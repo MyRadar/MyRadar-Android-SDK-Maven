@@ -1,0 +1,156 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.acmeaom.myradar",
+    "module": "myradar-sdk",
+    "version": "2.5.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myradar-sdk-2.5.0.aar",
+          "url": "myradar-sdk-2.5.0.aar",
+          "size": 1046374,
+          "sha512": "e03070f214dce7e499fe3807adfd7c2aef2bff04c4ed452894f7943d93a291eaed7b1299d74c84cf53a97aaeef8e8c8a8ac634c7b06a5f9906e4f19fcaafd8f6",
+          "sha256": "634e3949780a40d19dec3e267b51e46b2a146b9035a7b876079bd6887ebc28d3",
+          "sha1": "3a0712f57a32691b63bb1e96419fec2a6878c6b3",
+          "md5": "798b15607571527d9a5118107a1b8638"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp-bom",
+          "version": {
+            "requires": "5.4.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp"
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-ktx",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.05.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myradar-sdk-2.5.0.aar",
+          "url": "myradar-sdk-2.5.0.aar",
+          "size": 1046374,
+          "sha512": "e03070f214dce7e499fe3807adfd7c2aef2bff04c4ed452894f7943d93a291eaed7b1299d74c84cf53a97aaeef8e8c8a8ac634c7b06a5f9906e4f19fcaafd8f6",
+          "sha256": "634e3949780a40d19dec3e267b51e46b2a146b9035a7b876079bd6887ebc28d3",
+          "sha1": "3a0712f57a32691b63bb1e96419fec2a6878c6b3",
+          "md5": "798b15607571527d9a5118107a1b8638"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "myradar-sdk-2.5.0-sources.jar",
+          "url": "myradar-sdk-2.5.0-sources.jar",
+          "size": 199001,
+          "sha512": "f957726352017d85d9a08a7dded09246c667e209a529f71f71afd29048d19ca596d2fa64b3dc769906c8688866908732e10ae6ec403eb962b803e6b3813f247f",
+          "sha256": "e46dfd9c905e336bc775c6e373125bc6dad9321264450b25bf3d37270b84e05c",
+          "sha1": "bd2396ff2e8ada6a8e17d0c044e205482c4b09bf",
+          "md5": "58441733b9d38b1add487a5385a8cc76"
+        }
+      ]
+    }
+  ]
+}
